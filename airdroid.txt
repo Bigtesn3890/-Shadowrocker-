@@ -1,6 +1,6 @@
 DOMAIN-SUFFIX,id-cast.airdroid.com
 DOMAIN-SUFFIX,td.airdroid.com
-DOMAIN-SUFFIX,stat3.airdroid.com,DIRECT,pre-matching,extended-matching
-DOMAIN-SUFFIX,srv3.airdroid.com,DIRECT,pre-matching,extended-matching
-DOMAIN-SUFFIX,dl.airdroid.com,DIRECT,pre-matching,extended-matching
-DOMAIN-SUFFIX,jp-1-data.airdroid.com,DIRECT,pre-matching,extended-matching
+DOMAIN-SUFFIX,stat3.airdroid.com
+DOMAIN-SUFFIX,srv3.airdroid.com
+DOMAIN-SUFFIX,dl.airdroid.com
+DOMAIN-SUFFIX,jp-1-data.airdroid.com
